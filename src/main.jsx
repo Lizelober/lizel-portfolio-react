@@ -35,7 +35,7 @@ const projects = [
     description: 'A playful React-based lunch decision application that makes choosing where or what to eat more fun. Give the decision-making process a spin.',
     points: ['Interactive React-based user interface', 'Component-based frontend development', 'Deployed application with a separate source repository'],
     stack: ['React', 'JavaScript', 'CSS', 'Netlify'],
-    live: 'https://6b36673b657f07fc5377af60--coruscating-biscuit-486ce8.netlify.app/',
+    live: 'https://lizelober.github.io/lunch-roulette/',
     code: 'https://github.com/Lizelober/lunch-roulette',
     visual: 'roulette',
   },
